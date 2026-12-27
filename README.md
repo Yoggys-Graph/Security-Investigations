@@ -7,11 +7,12 @@ Portfolio: https://github.com/Yoggys-Graph/Cybersecurity-Portfolio
 
 ## Start Here, Best 3 Investigations
 
-| Investigation | Tools | What I Found | Skills Shown |
-| --- | --- | --- | --- |
-| SIEM Alert Triage | Splunk / Chronicle, log search | Suspicious authentication and IP activity requiring escalation | Alert triage, severity rating, escalation |
-| Phishing Investigation | Email headers, URL analysis | Malicious sender and link indicators of compromise | IOC extraction, header analysis |
-| Network Traffic Analysis | Wireshark, tcpdump | Suspicious DNS and TCP patterns in packet captures | Packet filtering, protocol analysis |
+- **[SOC Alert Triage: IP Blocklist](https://github.com/Yoggys-Graph/SOC-Alert-Triage-IP-Blocklist)**: Triaged alerts and built an IP blocklist from suspicious activity
+- **[SOC Incident Triage Portfolio](https://github.com/Yoggys-Graph/SOC-Incident-Triage-Portfolio)**: Incident triage, severity, and escalation documentation
+- **[Phishing Email Analysis](https://github.com/Yoggys-Graph/Phishing-Email-Analysis)**: Header, sender, and URL indicator analysis with verdict
+- **[Tcpdump Network Incident Investigation](https://github.com/Yoggys-Graph/Tcpdump-Network-Incident-Investigation)**: Packet capture filtering and suspicious traffic analysis
+- **[Python IP Allowlist Automation](https://github.com/Yoggys-Graph/Python-IP-Allowlist-Automation)**: Python automation for IP allowlist management
+- **[Linux File Permissions and Authorization](https://github.com/Yoggys-Graph/Linux-File-Permissions-Authorization)**: Linux permissions and access control investigation
 
 ## SIEM and Log Analysis
 - Searched and filtered security events by user, IP address, and timestamp
